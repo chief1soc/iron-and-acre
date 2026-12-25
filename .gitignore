@@ -1,0 +1,6 @@
+.godot/
+.tools/
+*.zip
+.DS_Store
+export/
+verify_*.png
