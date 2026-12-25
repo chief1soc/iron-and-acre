@@ -1,10 +1,16 @@
 # Iron and Acre
 
-A tiny peaceful farm prototype. You wake on your grandfather's farm, plant tomatoes, drive the red truck into town, sell the harvest to Mae's Market, and sleep.
+A peaceful farming sim for Steam by Ethos Creative Works. You play an old hippie farmer who inherits his grandfather's farm in a small town. This repo currently holds the design docs and a tiny playable prototype of the daily loop.
 
-This first slice is the daily loop only: farm, crop, truck, town sale, sleep.
+The long-term game: grow crops, raise a milk cow and chickens, split firewood, load the red truck, and drive into town to sell. No violence, just a calm farm day.
 
-## Run
+The current prototype is a 2D Godot slice: plant tomatoes, drive the red truck into town, sell the harvest to Mae's Market, and sleep.
+
+## Design
+
+- [GDD.md](GDD.md): Steam Direct research, one-page game design document, technical risks, and a prototype plan.
+
+## Run the prototype
 
 Godot 4.8 is in `.tools/Godot.app` on this machine.
 
