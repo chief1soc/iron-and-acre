@@ -10,7 +10,11 @@ The current prototype is a 2D Godot slice: plant tomatoes, drive the red truck i
 
 - [GDD.md](GDD.md): Steam Direct research, one-page game design document, technical risks, and a prototype plan.
 
-## Run the prototype
+## Play in the browser
+
+https://chief1soc.github.io/iron-and-acre/
+
+## Run the prototype on your computer
 
 Godot 4.8 is in `.tools/Godot.app` on this machine.
 
